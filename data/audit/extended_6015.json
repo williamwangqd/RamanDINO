@@ -1,0 +1,47 @@
+{
+  "plan": "f2dba10b5d3b30f60acd926e9dbe1116c53539b6ceebd700b6b7399e28ca49f1",
+  "checks": [
+    {
+      "device": "6015",
+      "seed": 42,
+      "arm": "pre",
+      "max_loss_gap": 0.0,
+      "max_auc_gap": 0.0
+    },
+    {
+      "device": "6015",
+      "seed": 42,
+      "arm": "random",
+      "max_loss_gap": 0.0,
+      "max_auc_gap": 0.0
+    },
+    {
+      "device": "6015",
+      "seed": 43,
+      "arm": "pre",
+      "max_loss_gap": 0.0,
+      "max_auc_gap": 0.0
+    },
+    {
+      "device": "6015",
+      "seed": 43,
+      "arm": "random",
+      "max_loss_gap": 0.0,
+      "max_auc_gap": 0.0
+    },
+    {
+      "device": "6015",
+      "seed": 44,
+      "arm": "pre",
+      "max_loss_gap": 0.0,
+      "max_auc_gap": 0.0
+    },
+    {
+      "device": "6015",
+      "seed": 44,
+      "arm": "random",
+      "max_loss_gap": 0.0,
+      "max_auc_gap": 0.0
+    }
+  ]
+}

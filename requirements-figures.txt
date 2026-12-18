@@ -1,0 +1,3 @@
+# 可选的图2至图4重绘环境，Matplotlib 可在无图形界面环境运行。
+-r requirements.txt
+matplotlib>=3.8,<4

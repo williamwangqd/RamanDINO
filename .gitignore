@@ -1,0 +1,31 @@
+# 复算产物、Python 缓存和本地开发环境不进入论文资料仓库。
+/outputs/
+**/__pycache__/
+*.py[cod]
+**/.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# 仅共享显式列出的匿名评分和历史设置，不跟踪原始矩阵、训练权重及本机配置。
+private/
+runs/
+dataset/
+datasets/
+*.pt
+*.pth
+*.pkl
+*.safetensors
+*.ckpt
+*.npz
+*.npy
+*.sqlite*
+.env
+.env.*
+*.key
+*.pem
+*.zip

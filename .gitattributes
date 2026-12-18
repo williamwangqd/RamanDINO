@@ -1,0 +1,6 @@
+# 方案、论文记录和原训练核心按字节核对。跨系统检出时保留它们的原始换行。
+* text=auto eol=lf
+/data/** -text
+/algorithms/training/paired_full.py -text
+*.png binary
+*.pdf binary
